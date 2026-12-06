@@ -1,66 +1,356 @@
-# Ex.No.10
-Content Creation (Reports, Articles, Case Studies, etc.) Using Prompt Patterns
+# Ex.No.10 – CONTENT CREATION USING PROMPT PATTERNS
 
-## Date:
-## Reg. No.
+### DATE:
+### REGISTER NUMBER:
 
-## Aim:
-To demonstrate how various prompting techniques (query decomposition, decision-making, semantic filtering, etc.) can be employed to create content such as reports, articles, case studies, or creative works like comic books, using ChatGPT or similar models. The objective is to highlight how different prompt structures affect the content's quality, coherence, and structure.
+## AIM
 
-## Procedure:
-1.	Introduction to Prompt Patterns: Begin by understanding the following prompt patterns:
-○	Query Decomposition: Breaking down complex queries into smaller, actionable parts.
-○	Decision Making: Asking the model to choose between options or directions.
-○	Answer Engineering: Refining outputs by giving detailed instructions on how to structure or format the answer.
-○	Fact Check List: Ensuring the content is factually accurate, especially for reports or case studies.
-○	Tail Generation: Extending the content logically to create depth in storytelling or analysis.
-○	Menu Actions: Presenting multiple action choices and guiding the AI to select one.
-○	Semantic Filter: Applying filters to control the tone, style, and accuracy of the content.
-2.	Choosing the Content Type: Decide on the type of content you want to create. This could be:
-○	Reports (e.g., industry analysis, sustainability reports, etc.)
-○	Case Studies (e.g., business solutions, technological innovations)
-○	Articles (e.g., opinion pieces, educational articles)
-○	Creative Content (e.g., comic book story, short stories, video scripts)
-3.	For example, you could choose a business report on market trends, a case study on a successful startup, or even a story-based prompt like creating a fictional world for a comic.
-4.	Creating the Prompts:
-○	Start with simple prompts to generate initial content.
-○	Gradually refine the prompts, moving toward more complex techniques like decision-making (asking the model to pick one of several options), tail generation (extending the narrative), and semantic filtering (adjusting style or tone).
-5.	Generating and Refining Outputs: Use the model to generate initial drafts, and then refine the outputs using iterative adjustments:
-○	For a report, prompt the model with basic data, then ask for a deeper analysis and insights.
-○	For creative content, refine the initial story idea with specific details on characters, settings, or actions.
-6.	Review and Evaluation: After generating content, evaluate the outputs for:
-○	Coherence: Is the generated content logical and structured?
-○	Creativity/Originality: Is the content engaging and fresh?
-○	Accuracy: Is the content factually accurate (for reports and case studies)?
-○	Tone and Style: Does the content match the intended tone (formal, creative, educational)?
-________________________________________
-Test Case Scenarios for Content Generation: (USE ANY 2)
-content generation scenarios:
-1.	Business Report on Market Trends
-2.	Case Study on Business Success
-3.	Article on Climate Change
-4.	Creative Writing - Sci-Fi Short Story
-5.	Educational Report on Renewable Energy
-6.	Product Launch Announcement
-7.	Travel Blog Post
-8.	Research Paper on Artificial Intelligence
-9.	Interview Transcript for Documentary
-10.	Sustainability Practices in Fashion
-11.	How to Build an E-commerce Website
-12.	Social Issue Awareness Campaign
-13.	Artificial Intelligence Impact on Healthcare
-## Instructions:
-1.	Select a Topic: Choose a topic (e.g., market trends, climate change, sci-fi story) that interests you.
-2.	Use Basic Prompts: Start by crafting simple, general prompts to generate initial content.
-3.	Refine Your Prompts: Gradually introduce more complexity by adding details, refining the structure, and using different prompt techniques like decision making or semantic filtering.
-4.	Evaluate the Output: Review the generated content for clarity, creativity, and accuracy.
-5.	Iterate for Improvement: Based on the feedback, refine the prompts and regenerate the content as needed.
+To demonstrate how different prompting techniques such as Query Decomposition, Decision Making, Answer Engineering, Fact Check List, Tail Generation, Menu Actions and Semantic Filter can be used to create reports, articles and other content using ChatGPT.
 
-## Deliverables:
-1.	First Draft: A basic draft of the report, case study, article, or story generated using simple prompts.
-2.	Refined Content: A more detailed and structured output, achieved by applying more advanced prompt techniques.
-3.	Multiple Versions: Different versions of the content, showing the effect of prompt changes on the output.
-4.	Final Version: The polished version of the content after incorporating feedback and refining the prompts.
+## AI TOOLS REQUIRED
 
-## Conclusion:
-By applying various prompting techniques, you can generate high-quality content for a wide range of use cases, from business reports and case studies to creative works like short stories and articles. This experiment demonstrates how structured prompting can guide AI models like ChatGPT to create coherent, accurate, and engaging outputs tailored to specific needs.
+1. ChatGPT
+2. Google Gemini
+3. Claude (Optional)
+
+# SCENARIO 1 – ARTICLE ON CLIMATE CHANGE
+
+## 1. INTRODUCTION
+
+Climate change refers to long-term changes in temperature and weather patterns. It is mainly caused by human activities such as burning fossil fuels, deforestation and pollution.
+
+## 2. BASIC PROMPT
+
+"Write an article about climate change and its effects on the environment."
+
+**Expected Output:**
+
+Climate change affects the environment by increasing temperatures, melting glaciers, causing floods and affecting living organisms.
+
+## 3. DIFFERENT PROMPT PATTERNS
+
+### 1. Query Decomposition
+
+**Definition:** Breaking a large question into smaller questions to generate a detailed answer.
+
+**Prompt:**
+
+"Write an article about climate change by answering these questions:
+
+1. What is climate change?
+2. What are its main causes?
+3. What are its effects on the environment?
+4. How does it affect humans?
+5. What are the possible solutions?"
+
+**Expected Output:**
+
+The AI generates an article with separate sections explaining the causes, effects and solutions of climate change.
+
+### 2. Decision Making
+
+**Definition:** Asking the AI to select the most suitable option from different choices.
+
+**Prompt:**
+
+"Choose the most important topic for an awareness article from the following: global warming, air pollution and deforestation. Select climate change as the main topic and explain why it is important for society."
+
+**Expected Output:**
+
+The AI selects climate change and explains its importance in protecting the environment and future generations.
+
+### 3. Answer Engineering
+
+**Definition:** Giving specific instructions about the structure and format of the answer.
+
+**Prompt:**
+
+"Write an educational article about climate change using the following format: introduction, causes, effects, solutions and conclusion. Use simple English and include suitable examples."
+
+**Expected Output:**
+
+The AI produces a well-organized article with headings and examples.
+
+### 4. Fact Check List
+
+**Definition:** Checking important facts to improve the accuracy of generated content.
+
+**Prompt:**
+
+"Write an article about climate change. Check whether the information about global warming, greenhouse gases, rising sea levels and environmental effects is scientifically accurate. Avoid unsupported claims and mention reliable sources."
+
+**Expected Output:**
+
+The AI provides an article with scientifically supported information and identifies important environmental facts.
+
+### 5. Tail Generation
+
+**Definition:** Extending existing content with additional relevant information.
+
+**Prompt:**
+
+"Continue the climate change article by adding more information about renewable energy, tree plantation, environmental protection and the role of students in reducing pollution."
+
+**Expected Output:**
+
+The AI extends the article with additional solutions and practical examples.
+
+### 6. Menu Actions
+
+**Definition:** Providing different choices and asking the AI to perform a selected action.
+
+**Prompt:**
+
+"Prepare content about climate change. Choose one of the following actions:
+
+1. Write an educational article.
+2. Create an awareness speech.
+3. Prepare a short report.
+4. Generate environmental slogans.
+
+Select option 1 and write an article in simple English."
+
+**Expected Output:**
+
+The AI selects the article-writing option and generates educational content.
+
+### 7. Semantic Filter
+
+**Definition:** Filtering the generated content based on tone, style, language and requirements.
+
+**Prompt:**
+
+"Write an article about climate change using simple English. Use an educational and informative tone. Avoid difficult scientific words, unnecessary information and repeated sentences. Make the content suitable for college students."
+
+**Expected Output:**
+
+The AI generates clear, simple and relevant educational content.
+
+## 4. FINAL REFINED CONTENT
+
+### Article: Climate Change and Its Effects on the Environment
+
+Climate change is one of the major environmental problems in the world. It refers to long-term changes in temperature and weather patterns.
+
+**Causes of Climate Change:**
+
+1. Burning fossil fuels such as coal, petrol and diesel.
+2. Cutting down trees and deforestation.
+3. Industrial pollution.
+4. Increasing greenhouse gas emissions.
+
+**Effects of Climate Change:**
+
+1. Increase in global temperature.
+2. Melting of glaciers and rising sea levels.
+3. Extreme weather conditions.
+4. Effects on agriculture and wildlife.
+
+**Solutions:**
+
+1. Plant more trees.
+2. Use renewable energy sources.
+3. Reduce pollution and plastic usage.
+4. Save electricity and water.
+5. Encourage public transportation.
+
+**Conclusion:**
+
+Climate change affects humans, animals and the environment. Everyone should take responsibility for protecting nature. Small actions can help create a better and healthier environment for future generations.
+
+---
+
+# SCENARIO 2 – HOW TO BUILD AN E-COMMERCE WEBSITE
+
+## 1. INTRODUCTION
+
+An e-commerce website is an online platform used to buy and sell products through the internet. Customers can view products, add items to their cart and make payments online.
+
+## 2. BASIC PROMPT
+
+"Explain how to build an e-commerce website."
+
+**Expected Output:**
+
+The AI explains the basic steps involved in creating an online shopping website.
+
+## 3. DIFFERENT PROMPT PATTERNS
+
+### 1. Query Decomposition
+
+**Prompt:**
+
+"Explain how to build an e-commerce website by answering these questions:
+
+1. What is an e-commerce website?
+2. Which technologies are required?
+3. How to design the homepage?
+4. How to add products?
+5. How to implement a shopping cart?
+6. How to integrate payment facilities?"
+
+**Expected Output:**
+
+The AI explains the development process step by step.
+
+### 2. Decision Making
+
+**Prompt:**
+
+"Choose the most suitable frontend technology for developing a beginner-level e-commerce website from HTML, CSS, JavaScript and React. Explain your choice and provide a simple development plan."
+
+**Expected Output:**
+
+The AI recommends a suitable technology based on the project requirements and explains its advantages.
+
+### 3. Answer Engineering
+
+**Prompt:**
+
+"Write a step-by-step guide for creating an e-commerce website. Divide the answer into introduction, requirements, frontend development, backend development, database, payment integration and conclusion. Use simple English."
+
+**Expected Output:**
+
+The AI provides an organized website development guide.
+
+### 4. Fact Check List
+
+**Prompt:**
+
+"Explain the technologies required to develop an e-commerce website. Check the purpose of HTML, CSS, JavaScript, React, databases and payment gateways. Ensure the technical information is correct."
+
+**Expected Output:**
+
+The AI explains the purpose of each technology and its role in website development.
+
+### 5. Tail Generation
+
+**Prompt:**
+
+"Continue the e-commerce website development guide by adding information about user login, product search, shopping cart, order tracking and website security."
+
+**Expected Output:**
+
+The AI extends the content with additional features and implementation details.
+
+### 6. Menu Actions
+
+**Prompt:**
+
+"Create content for an e-commerce website project. Select one of these options:
+
+1. Project report.
+2. Website development tutorial.
+3. Project presentation.
+4. Website feature list.
+
+Choose option 2 and explain the development process."
+
+**Expected Output:**
+
+The AI selects the tutorial option and generates a development guide.
+
+### 7. Semantic Filter
+
+**Prompt:**
+
+"Explain how to build an e-commerce website using simple English. Keep the explanation beginner-friendly, practical and well-organized. Avoid unnecessary technical details and include examples."
+
+**Expected Output:**
+
+The AI generates simple and understandable website development instructions.
+
+## 4. FINAL REFINED CONTENT
+
+### How to Build an E-commerce Website
+
+An e-commerce website helps customers purchase products online. It provides an easy way to view products, place orders and make payments.
+
+**Steps to Develop an E-commerce Website:**
+
+**Step 1 – Create the Frontend**
+
+Use HTML to create the webpage structure, CSS to design the website and JavaScript to add interactive features.
+
+**Step 2 – Create the Homepage**
+
+Design a homepage with a navigation bar, product categories, search bar and offers.
+
+**Step 3 – Add Products**
+
+Display product names, images, descriptions and prices.
+
+**Step 4 – Shopping Cart**
+
+Allow customers to add products to their cart, update quantities and remove items.
+
+**Step 5 – Backend Development**
+
+Use a backend technology to manage users, products and orders.
+
+**Step 6 – Database**
+
+Store customer details, product information and order details in a database.
+
+**Step 7 – Payment Integration**
+
+Integrate a secure payment gateway to process online payments.
+
+**Step 8 – Testing**
+
+Test all website features and correct errors before publishing the website.
+
+**Conclusion:**
+
+An e-commerce website makes online shopping easier and faster. By using technologies such as HTML, CSS, JavaScript and databases, we can develop a useful online shopping platform.
+
+---
+
+## 5. COMPARISON OF PROMPT PATTERNS
+
+| Prompt Pattern | Main Purpose | Output |
+|---|---|---|
+| Query Decomposition | Break questions into parts | Detailed content |
+| Decision Making | Select the best option | Suitable solution |
+| Answer Engineering | Define answer format | Structured content |
+| Fact Check List | Verify information | More reliable content |
+| Tail Generation | Extend existing content | Detailed explanation |
+| Menu Actions | Select an action | Task-based content |
+| Semantic Filter | Control tone and style | Clear content |
+
+## 6. EVALUATION TABLE
+
+The following sample scores use a scale of 1 to 5.
+
+| Criteria | Basic Prompt | Refined Prompt |
+|---|---:|---:|
+| Coherence | 3 | 5 |
+| Creativity | 3 | 4 |
+| Accuracy | 3 | 5 |
+| Structure | 2 | 5 |
+| Clarity | 3 | 5 |
+| **Total** | **14/25** | **24/25** |
+
+## 7. ANALYSIS AND OBSERVATIONS
+
+1. Basic prompts generate general information.
+2. Query decomposition produces detailed content.
+3. Decision-making prompts help select suitable solutions.
+4. Answer engineering improves the structure of the content.
+5. Fact check lists help identify incorrect information.
+6. Tail generation extends the existing content.
+7. Semantic filtering improves clarity and readability.
+
+## 8. RESULT ANALYSIS
+
+Different prompting techniques were applied to two content-generation scenarios. The generated outputs were compared based on coherence, creativity, accuracy, structure and clarity.
+
+Refined prompts produced more organized and useful content than basic prompts.
+
+## CONCLUSION
+
+Thus, different prompting techniques were successfully applied to create an educational article on climate change and a guide on building an e-commerce website. The experiment helped to understand how query decomposition, decision-making, answer engineering, fact checking, tail generation, menu actions and semantic filtering improve AI-generated content.
+
+## RESULT
+
+The content-generation experiment was successfully performed using different prompt patterns. The importance of structured prompts in generating clear, accurate and meaningful content was studied.
